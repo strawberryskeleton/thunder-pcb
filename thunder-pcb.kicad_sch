@@ -2286,6 +2286,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 111.76) (xy 116.84 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7af2e111-0190-4c0f-bab0-744752665176")
+	)
+	(wire
+		(pts
 			(xy 119.38 68.58) (xy 128.27 68.58)
 		)
 		(stroke
@@ -2333,6 +2343,16 @@
 			(type default)
 		)
 		(uuid "ab3e12df-3504-414d-a095-8a13fc0a8ce2")
+	)
+	(wire
+		(pts
+			(xy 121.92 109.22) (xy 121.92 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b62cb00a-28f0-4ef5-9e6e-7f81d38dd19e")
 	)
 	(wire
 		(pts
@@ -2453,6 +2473,16 @@
 			(type default)
 		)
 		(uuid "fc82ed6b-bb9d-4d7b-8bd8-98324a00822d")
+	)
+	(wire
+		(pts
+			(xy 124.46 109.22) (xy 124.46 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdf3ef78-2a7e-4c2d-9b65-90c7bbbaf182")
 	)
 	(label "p4"
 		(at 236.22 81.28 180)
@@ -2696,7 +2726,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "1k"
 			(at 111.76 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2707,7 +2737,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 109.982 71.12 90)
 			(hide yes)
 			(show_name no)
@@ -2864,7 +2894,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 240.03 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2954,7 +2984,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 240.03 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3014,6 +3044,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 116.84 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "47e3b466-1966-4d41-94c1-de6c33225c5d")
+		(property "Reference" "#PWR010"
+			(at 116.84 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 116.84 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 116.84 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "234b6a1c-da74-4b99-b283-1d07ce0424cd")
+		)
+		(instances
+			(project "thunder-pcb"
+				(path "/66790969-396a-46c8-b156-8620ebd593c8"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 240.03 81.28 180)
 		(unit 1)
@@ -3044,7 +3152,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 240.03 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3134,7 +3242,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 240.03 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3379,7 +3487,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 240.03 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -3547,7 +3655,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 240.03 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3637,7 +3745,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 140.97 52.3748 0)
 			(hide yes)
 			(show_name no)
@@ -3716,7 +3824,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 240.03 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -3806,7 +3914,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 240.03 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3973,7 +4081,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 240.03 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4110,6 +4218,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 124.46 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7242221-14bb-4f67-b2ee-6666c6f61094")
+		(property "Reference" "#PWR09"
+			(at 124.46 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 124.46 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 124.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e4dd8f2-8875-4adb-ab5c-b4f00053aae9")
+		)
+		(instances
+			(project "thunder-pcb"
+				(path "/66790969-396a-46c8-b156-8620ebd593c8"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 127 77.47 270)
 		(unit 1)
@@ -4140,7 +4326,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_LCC:PLCC-44_16.6x16.6mm_P1.27mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
 			(at 123.19 78.4352 0)
 			(hide yes)
 			(show_name no)
@@ -4299,7 +4485,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical"
 			(at 119.38 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4560,7 +4746,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 156.21 123.19 0)
+		(at 121.92 104.14 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4571,29 +4757,29 @@
 		(fields_autoplaced yes)
 		(uuid "f52f6147-dd6e-4871-bb04-4f5637e5b914")
 		(property "Reference" "J1"
-			(at 157.48 123.1899 0)
+			(at 125.73 103.5049 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "Conn_01x02_Socket"
-			(at 157.48 125.7299 0)
+			(at 125.73 106.0449 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 156.21 123.19 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 121.92 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4604,7 +4790,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 123.19 0)
+			(at 121.92 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4615,7 +4801,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 156.21 123.19 0)
+			(at 121.92 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4674,7 +4860,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-40_W15.24mm"
+		(property "Footprint" "custom:N16"
 			(at 191.77 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4797,7 +4983,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 244.602 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -4876,7 +5062,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 240.03 62.23 0)
 			(hide yes)
 			(show_name no)
